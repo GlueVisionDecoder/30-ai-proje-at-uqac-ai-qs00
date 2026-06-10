@@ -1,4 +1,4 @@
-# 
+# 独家 30+ AI Projects at UQAC 工具。集成 AI伦理 和 强化学习，性能最大化。
 
 
 
